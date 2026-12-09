@@ -1,0 +1,2812 @@
+{
+ "chap-tilak": {
+  "laptop": {
+   "base": [
+    1280,
+    720
+   ],
+   "items": [
+    {
+     "file": "sprites/chap-tilak/laptop_00.png",
+     "layer": 2,
+     "x": -40,
+     "y": 380,
+     "w": 154,
+     "h": 190,
+     "rot0": -22.1,
+     "spin": -0.4,
+     "phase": 5.96
+    },
+    {
+     "file": "sprites/chap-tilak/laptop_01.png",
+     "layer": 2,
+     "x": 1130,
+     "y": -30,
+     "w": 175,
+     "h": 200,
+     "rot0": -7.1,
+     "spin": 0.4,
+     "phase": 0.11
+    },
+    {
+     "file": "sprites/chap-tilak/laptop_02.png",
+     "layer": 2,
+     "x": 1150,
+     "y": 500,
+     "w": 205,
+     "h": 190,
+     "rot0": 14.4,
+     "spin": 0.25,
+     "phase": 2.36
+    },
+    {
+     "file": "sprites/chap-tilak/laptop_03.png",
+     "layer": 2,
+     "x": -45,
+     "y": 560,
+     "w": 162,
+     "h": 150,
+     "rot0": 17.1,
+     "spin": 0.4,
+     "phase": 0.29
+    },
+    {
+     "file": "sprites/chap-tilak/laptop_04.png",
+     "layer": 1,
+     "x": 575,
+     "y": 28,
+     "w": 89,
+     "h": 110,
+     "rot0": -16.0,
+     "spin": -0.25,
+     "phase": 0.75
+    },
+    {
+     "file": "sprites/chap-tilak/laptop_05.png",
+     "layer": 1,
+     "x": 585,
+     "y": 590,
+     "w": 105,
+     "h": 120,
+     "rot0": -12.7,
+     "spin": 0.4,
+     "phase": 2.16
+    },
+    {
+     "file": "sprites/chap-tilak/laptop_06.png",
+     "layer": 1,
+     "x": 280,
+     "y": -40,
+     "w": 162,
+     "h": 150,
+     "rot0": -7.3,
+     "spin": 0.25,
+     "phase": 4.87
+    },
+    {
+     "file": "sprites/chap-tilak/laptop_07.png",
+     "layer": 1,
+     "x": 930,
+     "y": 140,
+     "w": 86,
+     "h": 80,
+     "rot0": -19.6,
+     "spin": 0.25,
+     "phase": 5.4
+    },
+    {
+     "file": "sprites/chap-tilak/laptop_08.png",
+     "layer": 1,
+     "x": 20,
+     "y": 250,
+     "w": 75,
+     "h": 70,
+     "rot0": -23.2,
+     "spin": -0.4,
+     "phase": 1.31
+    },
+    {
+     "file": "sprites/chap-tilak/laptop_09.png",
+     "layer": 1,
+     "x": 860,
+     "y": 570,
+     "w": 102,
+     "h": 95,
+     "rot0": 0.6,
+     "spin": 0.25,
+     "phase": 5.77
+    },
+    {
+     "file": "sprites/chap-tilak/laptop_10.png",
+     "layer": 1,
+     "x": 1090,
+     "y": 610,
+     "w": 103,
+     "h": 79,
+     "rot0": -8.0,
+     "spin": -0.4,
+     "phase": 1.96
+    },
+    {
+     "file": "sprites/chap-tilak/laptop_11.png",
+     "layer": 1,
+     "x": 600,
+     "y": 330,
+     "w": 68,
+     "h": 70,
+     "rot0": -9.2,
+     "spin": -0.25,
+     "phase": 5.02
+    },
+    {
+     "file": "sprites/chap-tilak/laptop_12.png",
+     "layer": 0,
+     "x": 560,
+     "y": 320,
+     "w": 56,
+     "h": 60,
+     "rot0": 6.3,
+     "spin": 0.25,
+     "phase": 6.26
+    },
+    {
+     "file": "sprites/chap-tilak/laptop_13.png",
+     "layer": 0,
+     "x": 1200,
+     "y": 640,
+     "w": 61,
+     "h": 60,
+     "rot0": -16.9,
+     "spin": -0.4,
+     "phase": 0.51
+    },
+    {
+     "file": "sprites/chap-tilak/laptop_14.png",
+     "layer": 0,
+     "x": 640,
+     "y": 150,
+     "w": 62,
+     "h": 70,
+     "rot0": 5.0,
+     "spin": 0.4,
+     "phase": 0.2
+    },
+    {
+     "file": "sprites/chap-tilak/laptop_15.png",
+     "layer": 0,
+     "x": 700,
+     "y": 200,
+     "w": 29,
+     "h": 40,
+     "rot0": 12.0,
+     "spin": 0.25,
+     "phase": 5.19
+    },
+    {
+     "file": "sprites/chap-tilak/laptop_16.png",
+     "layer": 0,
+     "x": 50,
+     "y": 300,
+     "w": 27,
+     "h": 40,
+     "rot0": -2.2,
+     "spin": 0.4,
+     "phase": 0.91
+    },
+    {
+     "file": "sprites/chap-tilak/laptop_17.png",
+     "layer": 0,
+     "x": 640,
+     "y": 520,
+     "w": 38,
+     "h": 40,
+     "rot0": 24.0,
+     "spin": -0.4,
+     "phase": 5.03
+    },
+    {
+     "file": "sprites/chap-tilak/laptop_18.png",
+     "layer": 0,
+     "x": 1240,
+     "y": 200,
+     "w": 28,
+     "h": 40,
+     "rot0": -8.3,
+     "spin": -0.25,
+     "phase": 0.82
+    },
+    {
+     "file": "sprites/chap-tilak/laptop_19.png",
+     "layer": 0,
+     "x": 330,
+     "y": 640,
+     "w": 57,
+     "h": 34,
+     "rot0": 11.6,
+     "spin": -0.25,
+     "phase": 3.96
+    }
+   ]
+  },
+  "phone": {
+   "base": [
+    390,
+    844
+   ],
+   "items": [
+    {
+     "file": "sprites/chap-tilak/phone_00.png",
+     "layer": 2,
+     "x": -42,
+     "y": 380,
+     "w": 89,
+     "h": 110,
+     "rot0": -8.0,
+     "spin": -0.25,
+     "phase": 3.65
+    },
+    {
+     "file": "sprites/chap-tilak/phone_01.png",
+     "layer": 2,
+     "x": 310,
+     "y": 330,
+     "w": 105,
+     "h": 120,
+     "rot0": -24.4,
+     "spin": 0.25,
+     "phase": 2.05
+    },
+    {
+     "file": "sprites/chap-tilak/phone_02.png",
+     "layer": 2,
+     "x": 315,
+     "y": 600,
+     "w": 119,
+     "h": 110,
+     "rot0": -11.3,
+     "spin": 0.25,
+     "phase": 5.13
+    },
+    {
+     "file": "sprites/chap-tilak/phone_03.png",
+     "layer": 2,
+     "x": -40,
+     "y": 650,
+     "w": 108,
+     "h": 100,
+     "rot0": 7.4,
+     "spin": 0.25,
+     "phase": 2.18
+    },
+    {
+     "file": "sprites/chap-tilak/phone_04.png",
+     "layer": 1,
+     "x": 8,
+     "y": 28,
+     "w": 65,
+     "h": 80,
+     "rot0": 7.2,
+     "spin": 0.4,
+     "phase": 2.2
+    },
+    {
+     "file": "sprites/chap-tilak/phone_05.png",
+     "layer": 1,
+     "x": 318,
+     "y": 330,
+     "w": 70,
+     "h": 80,
+     "rot0": 17.1,
+     "spin": 0.4,
+     "phase": 6.13
+    },
+    {
+     "file": "sprites/chap-tilak/phone_06.png",
+     "layer": 1,
+     "x": 10,
+     "y": 470,
+     "w": 97,
+     "h": 90,
+     "rot0": 22.8,
+     "spin": -0.25,
+     "phase": 3.32
+    },
+    {
+     "file": "sprites/chap-tilak/phone_07.png",
+     "layer": 1,
+     "x": 210,
+     "y": 760,
+     "w": 97,
+     "h": 90,
+     "rot0": -16.7,
+     "spin": 0.25,
+     "phase": 5.89
+    },
+    {
+     "file": "sprites/chap-tilak/phone_08.png",
+     "layer": 1,
+     "x": 330,
+     "y": 770,
+     "w": 75,
+     "h": 70,
+     "rot0": -1.1,
+     "spin": -0.4,
+     "phase": 4.52
+    },
+    {
+     "file": "sprites/chap-tilak/phone_09.png",
+     "layer": 0,
+     "x": 300,
+     "y": 240,
+     "w": 37,
+     "h": 40,
+     "rot0": 11.5,
+     "spin": -0.25,
+     "phase": 3.87
+    },
+    {
+     "file": "sprites/chap-tilak/phone_10.png",
+     "layer": 0,
+     "x": 40,
+     "y": 200,
+     "w": 40,
+     "h": 40,
+     "rot0": 21.8,
+     "spin": 0.4,
+     "phase": 1.9
+    },
+    {
+     "file": "sprites/chap-tilak/phone_11.png",
+     "layer": 0,
+     "x": 180,
+     "y": 500,
+     "w": 35,
+     "h": 40,
+     "rot0": 2.7,
+     "spin": 0.25,
+     "phase": 4.52
+    },
+    {
+     "file": "sprites/chap-tilak/phone_12.png",
+     "layer": 0,
+     "x": 120,
+     "y": 800,
+     "w": 29,
+     "h": 40,
+     "rot0": -23.6,
+     "spin": -0.25,
+     "phase": 3.68
+    },
+    {
+     "file": "sprites/chap-tilak/phone_13.png",
+     "layer": 0,
+     "x": 350,
+     "y": 520,
+     "w": 27,
+     "h": 40,
+     "rot0": 6.2,
+     "spin": -0.25,
+     "phase": 1.38
+    }
+   ]
+  }
+ },
+ "haldi": {
+  "laptop": {
+   "base": [
+    1280,
+    720
+   ],
+   "items": [
+    {
+     "file": "sprites/haldi/laptop_00.png",
+     "layer": 2,
+     "x": -40,
+     "y": 380,
+     "w": 189,
+     "h": 189,
+     "rot0": -12.0,
+     "spin": 0.25,
+     "phase": 3.12
+    },
+    {
+     "file": "sprites/haldi/laptop_01.png",
+     "layer": 2,
+     "x": 1130,
+     "y": -30,
+     "w": 215,
+     "h": 200,
+     "rot0": -4.2,
+     "spin": 0.25,
+     "phase": 5.94
+    },
+    {
+     "file": "sprites/haldi/laptop_02.png",
+     "layer": 2,
+     "x": 1150,
+     "y": 500,
+     "w": 199,
+     "h": 190,
+     "rot0": -9.6,
+     "spin": 0.25,
+     "phase": 0.9
+    },
+    {
+     "file": "sprites/haldi/laptop_03.png",
+     "layer": 2,
+     "x": -45,
+     "y": 560,
+     "w": 111,
+     "h": 150,
+     "rot0": -23.8,
+     "spin": 0.4,
+     "phase": 1.54
+    },
+    {
+     "file": "sprites/haldi/laptop_04.png",
+     "layer": 1,
+     "x": 575,
+     "y": 28,
+     "w": 110,
+     "h": 110,
+     "rot0": -23.0,
+     "spin": -0.25,
+     "phase": 5.19
+    },
+    {
+     "file": "sprites/haldi/laptop_05.png",
+     "layer": 1,
+     "x": 585,
+     "y": 590,
+     "w": 129,
+     "h": 120,
+     "rot0": -24.3,
+     "spin": 0.25,
+     "phase": 1.53
+    },
+    {
+     "file": "sprites/haldi/laptop_06.png",
+     "layer": 1,
+     "x": 280,
+     "y": -40,
+     "w": 157,
+     "h": 150,
+     "rot0": -1.3,
+     "spin": -0.4,
+     "phase": 1.54
+    },
+    {
+     "file": "sprites/haldi/laptop_07.png",
+     "layer": 1,
+     "x": 930,
+     "y": 140,
+     "w": 59,
+     "h": 80,
+     "rot0": -11.6,
+     "spin": -0.25,
+     "phase": 4.53
+    },
+    {
+     "file": "sprites/haldi/laptop_08.png",
+     "layer": 1,
+     "x": 20,
+     "y": 250,
+     "w": 62,
+     "h": 70,
+     "rot0": -10.7,
+     "spin": 0.4,
+     "phase": 3.82
+    },
+    {
+     "file": "sprites/haldi/laptop_09.png",
+     "layer": 1,
+     "x": 860,
+     "y": 570,
+     "w": 109,
+     "h": 80,
+     "rot0": -1.3,
+     "spin": -0.4,
+     "phase": 0.1
+    },
+    {
+     "file": "sprites/haldi/laptop_10.png",
+     "layer": 1,
+     "x": 1090,
+     "y": 610,
+     "w": 92,
+     "h": 90,
+     "rot0": -18.7,
+     "spin": 0.25,
+     "phase": 3.35
+    },
+    {
+     "file": "sprites/haldi/laptop_11.png",
+     "layer": 1,
+     "x": 600,
+     "y": 330,
+     "w": 80,
+     "h": 49,
+     "rot0": -8.2,
+     "spin": 0.25,
+     "phase": 4.59
+    },
+    {
+     "file": "sprites/haldi/laptop_12.png",
+     "layer": 0,
+     "x": 560,
+     "y": 320,
+     "w": 54,
+     "h": 60,
+     "rot0": -23.7,
+     "spin": 0.25,
+     "phase": 2.27
+    },
+    {
+     "file": "sprites/haldi/laptop_13.png",
+     "layer": 0,
+     "x": 1200,
+     "y": 640,
+     "w": 58,
+     "h": 60,
+     "rot0": 12.3,
+     "spin": -0.25,
+     "phase": 0.23
+    },
+    {
+     "file": "sprites/haldi/laptop_14.png",
+     "layer": 0,
+     "x": 640,
+     "y": 150,
+     "w": 70,
+     "h": 70,
+     "rot0": -12.4,
+     "spin": 0.4,
+     "phase": 4.31
+    },
+    {
+     "file": "sprites/haldi/laptop_15.png",
+     "layer": 0,
+     "x": 700,
+     "y": 200,
+     "w": 38,
+     "h": 40,
+     "rot0": -19.6,
+     "spin": -0.25,
+     "phase": 0.09
+    },
+    {
+     "file": "sprites/haldi/laptop_16.png",
+     "layer": 0,
+     "x": 50,
+     "y": 300,
+     "w": 37,
+     "h": 40,
+     "rot0": 13.9,
+     "spin": 0.4,
+     "phase": 3.74
+    },
+    {
+     "file": "sprites/haldi/laptop_17.png",
+     "layer": 0,
+     "x": 640,
+     "y": 520,
+     "w": 37,
+     "h": 40,
+     "rot0": 9.5,
+     "spin": 0.4,
+     "phase": 5.39
+    },
+    {
+     "file": "sprites/haldi/laptop_18.png",
+     "layer": 0,
+     "x": 1240,
+     "y": 200,
+     "w": 37,
+     "h": 40,
+     "rot0": 17.1,
+     "spin": 0.4,
+     "phase": 2.46
+    },
+    {
+     "file": "sprites/haldi/laptop_19.png",
+     "layer": 0,
+     "x": 330,
+     "y": 640,
+     "w": 51,
+     "h": 50,
+     "rot0": 17.6,
+     "spin": -0.25,
+     "phase": 5.65
+    }
+   ]
+  },
+  "phone": {
+   "base": [
+    390,
+    844
+   ],
+   "items": [
+    {
+     "file": "sprites/haldi/phone_00.png",
+     "layer": 2,
+     "x": -42,
+     "y": 380,
+     "w": 110,
+     "h": 110,
+     "rot0": -14.3,
+     "spin": -0.4,
+     "phase": 4.15
+    },
+    {
+     "file": "sprites/haldi/phone_01.png",
+     "layer": 2,
+     "x": 310,
+     "y": 330,
+     "w": 129,
+     "h": 120,
+     "rot0": 12.3,
+     "spin": 0.25,
+     "phase": 0.36
+    },
+    {
+     "file": "sprites/haldi/phone_02.png",
+     "layer": 2,
+     "x": 315,
+     "y": 600,
+     "w": 115,
+     "h": 110,
+     "rot0": 3.8,
+     "spin": 0.4,
+     "phase": 5.52
+    },
+    {
+     "file": "sprites/haldi/phone_03.png",
+     "layer": 2,
+     "x": -40,
+     "y": 650,
+     "w": 74,
+     "h": 100,
+     "rot0": -18.3,
+     "spin": 0.4,
+     "phase": 0.57
+    },
+    {
+     "file": "sprites/haldi/phone_04.png",
+     "layer": 1,
+     "x": 8,
+     "y": 28,
+     "w": 80,
+     "h": 80,
+     "rot0": 9.3,
+     "spin": 0.4,
+     "phase": 3.07
+    },
+    {
+     "file": "sprites/haldi/phone_05.png",
+     "layer": 1,
+     "x": 318,
+     "y": 330,
+     "w": 86,
+     "h": 80,
+     "rot0": 21.9,
+     "spin": 0.25,
+     "phase": 5.74
+    },
+    {
+     "file": "sprites/haldi/phone_06.png",
+     "layer": 1,
+     "x": 10,
+     "y": 470,
+     "w": 94,
+     "h": 90,
+     "rot0": -18.1,
+     "spin": 0.25,
+     "phase": 0.95
+    },
+    {
+     "file": "sprites/haldi/phone_07.png",
+     "layer": 1,
+     "x": 210,
+     "y": 760,
+     "w": 67,
+     "h": 90,
+     "rot0": 6.6,
+     "spin": 0.25,
+     "phase": 5.72
+    },
+    {
+     "file": "sprites/haldi/phone_08.png",
+     "layer": 1,
+     "x": 330,
+     "y": 770,
+     "w": 62,
+     "h": 70,
+     "rot0": 2.7,
+     "spin": -0.25,
+     "phase": 1.65
+    },
+    {
+     "file": "sprites/haldi/phone_09.png",
+     "layer": 0,
+     "x": 300,
+     "y": 240,
+     "w": 36,
+     "h": 40,
+     "rot0": 2.6,
+     "spin": 0.25,
+     "phase": 5.23
+    },
+    {
+     "file": "sprites/haldi/phone_10.png",
+     "layer": 0,
+     "x": 40,
+     "y": 200,
+     "w": 39,
+     "h": 40,
+     "rot0": -10.8,
+     "spin": -0.25,
+     "phase": 5.07
+    },
+    {
+     "file": "sprites/haldi/phone_11.png",
+     "layer": 0,
+     "x": 180,
+     "y": 500,
+     "w": 40,
+     "h": 40,
+     "rot0": 18.2,
+     "spin": 0.4,
+     "phase": 4.63
+    },
+    {
+     "file": "sprites/haldi/phone_12.png",
+     "layer": 0,
+     "x": 120,
+     "y": 800,
+     "w": 38,
+     "h": 40,
+     "rot0": -16.0,
+     "spin": -0.4,
+     "phase": 4.11
+    },
+    {
+     "file": "sprites/haldi/phone_13.png",
+     "layer": 0,
+     "x": 350,
+     "y": 520,
+     "w": 37,
+     "h": 40,
+     "rot0": -20.7,
+     "spin": -0.4,
+     "phase": 0.57
+    }
+   ]
+  }
+ },
+ "mayra": {
+  "laptop": {
+   "base": [
+    1280,
+    720
+   ],
+   "items": [
+    {
+     "file": "sprites/mayra/laptop_00.png",
+     "layer": 2,
+     "x": -40,
+     "y": 380,
+     "w": 198,
+     "h": 190,
+     "rot0": -12.3,
+     "spin": 0.25,
+     "phase": 5.14
+    },
+    {
+     "file": "sprites/mayra/laptop_01.png",
+     "layer": 2,
+     "x": 1130,
+     "y": -30,
+     "w": 216,
+     "h": 200,
+     "rot0": 12.5,
+     "spin": -0.25,
+     "phase": 0.21
+    },
+    {
+     "file": "sprites/mayra/laptop_02.png",
+     "layer": 2,
+     "x": 1150,
+     "y": 500,
+     "w": 192,
+     "h": 190,
+     "rot0": 19.8,
+     "spin": 0.25,
+     "phase": 5.81
+    },
+    {
+     "file": "sprites/mayra/laptop_03.png",
+     "layer": 2,
+     "x": -45,
+     "y": 560,
+     "w": 125,
+     "h": 150,
+     "rot0": -6.6,
+     "spin": -0.4,
+     "phase": 4.32
+    },
+    {
+     "file": "sprites/mayra/laptop_04.png",
+     "layer": 1,
+     "x": 575,
+     "y": 28,
+     "w": 115,
+     "h": 110,
+     "rot0": 8.7,
+     "spin": 0.4,
+     "phase": 5.33
+    },
+    {
+     "file": "sprites/mayra/laptop_05.png",
+     "layer": 1,
+     "x": 585,
+     "y": 590,
+     "w": 130,
+     "h": 120,
+     "rot0": -17.2,
+     "spin": 0.25,
+     "phase": 1.83
+    },
+    {
+     "file": "sprites/mayra/laptop_06.png",
+     "layer": 1,
+     "x": 280,
+     "y": -40,
+     "w": 151,
+     "h": 150,
+     "rot0": 8.7,
+     "spin": -0.25,
+     "phase": 0.21
+    },
+    {
+     "file": "sprites/mayra/laptop_07.png",
+     "layer": 1,
+     "x": 930,
+     "y": 140,
+     "w": 66,
+     "h": 80,
+     "rot0": 10.7,
+     "spin": -0.25,
+     "phase": 4.12
+    },
+    {
+     "file": "sprites/mayra/laptop_08.png",
+     "layer": 1,
+     "x": 20,
+     "y": 250,
+     "w": 71,
+     "h": 70,
+     "rot0": 5.9,
+     "spin": 0.25,
+     "phase": 4.27
+    },
+    {
+     "file": "sprites/mayra/laptop_09.png",
+     "layer": 1,
+     "x": 860,
+     "y": 570,
+     "w": 96,
+     "h": 95,
+     "rot0": -15.8,
+     "spin": 0.25,
+     "phase": 1.78
+    },
+    {
+     "file": "sprites/mayra/laptop_10.png",
+     "layer": 1,
+     "x": 1090,
+     "y": 610,
+     "w": 90,
+     "h": 90,
+     "rot0": 11.6,
+     "spin": 0.4,
+     "phase": 1.03
+    },
+    {
+     "file": "sprites/mayra/laptop_11.png",
+     "layer": 1,
+     "x": 600,
+     "y": 330,
+     "w": 70,
+     "h": 70,
+     "rot0": -13.0,
+     "spin": -0.25,
+     "phase": 5.91
+    },
+    {
+     "file": "sprites/mayra/laptop_12.png",
+     "layer": 0,
+     "x": 560,
+     "y": 320,
+     "w": 62,
+     "h": 60,
+     "rot0": 7.3,
+     "spin": 0.4,
+     "phase": 4.56
+    },
+    {
+     "file": "sprites/mayra/laptop_13.png",
+     "layer": 0,
+     "x": 1200,
+     "y": 640,
+     "w": 65,
+     "h": 60,
+     "rot0": -11.5,
+     "spin": 0.4,
+     "phase": 0.38
+    },
+    {
+     "file": "sprites/mayra/laptop_14.png",
+     "layer": 0,
+     "x": 640,
+     "y": 150,
+     "w": 70,
+     "h": 70,
+     "rot0": 14.0,
+     "spin": 0.4,
+     "phase": 1.07
+    },
+    {
+     "file": "sprites/mayra/laptop_15.png",
+     "layer": 0,
+     "x": 700,
+     "y": 200,
+     "w": 33,
+     "h": 40,
+     "rot0": -23.3,
+     "spin": 0.25,
+     "phase": 5.9
+    },
+    {
+     "file": "sprites/mayra/laptop_16.png",
+     "layer": 0,
+     "x": 50,
+     "y": 300,
+     "w": 40,
+     "h": 40,
+     "rot0": 10.8,
+     "spin": -0.25,
+     "phase": 5.64
+    },
+    {
+     "file": "sprites/mayra/laptop_17.png",
+     "layer": 0,
+     "x": 640,
+     "y": 520,
+     "w": 40,
+     "h": 40,
+     "rot0": -0.4,
+     "spin": 0.4,
+     "phase": 0.34
+    },
+    {
+     "file": "sprites/mayra/laptop_18.png",
+     "layer": 0,
+     "x": 1240,
+     "y": 200,
+     "w": 40,
+     "h": 40,
+     "rot0": -12.8,
+     "spin": -0.4,
+     "phase": 3.12
+    },
+    {
+     "file": "sprites/mayra/laptop_19.png",
+     "layer": 0,
+     "x": 330,
+     "y": 640,
+     "w": 50,
+     "h": 50,
+     "rot0": 14.1,
+     "spin": -0.4,
+     "phase": 1.6
+    }
+   ]
+  },
+  "phone": {
+   "base": [
+    390,
+    844
+   ],
+   "items": [
+    {
+     "file": "sprites/mayra/phone_00.png",
+     "layer": 2,
+     "x": -42,
+     "y": 380,
+     "w": 115,
+     "h": 110,
+     "rot0": 23.4,
+     "spin": -0.25,
+     "phase": 1.73
+    },
+    {
+     "file": "sprites/mayra/phone_01.png",
+     "layer": 2,
+     "x": 310,
+     "y": 330,
+     "w": 130,
+     "h": 120,
+     "rot0": -0.4,
+     "spin": -0.25,
+     "phase": 0.3
+    },
+    {
+     "file": "sprites/mayra/phone_02.png",
+     "layer": 2,
+     "x": 315,
+     "y": 600,
+     "w": 111,
+     "h": 110,
+     "rot0": -15.0,
+     "spin": 0.25,
+     "phase": 5.54
+    },
+    {
+     "file": "sprites/mayra/phone_03.png",
+     "layer": 2,
+     "x": -40,
+     "y": 650,
+     "w": 83,
+     "h": 100,
+     "rot0": 19.3,
+     "spin": -0.4,
+     "phase": 2.64
+    },
+    {
+     "file": "sprites/mayra/phone_04.png",
+     "layer": 1,
+     "x": 8,
+     "y": 28,
+     "w": 83,
+     "h": 80,
+     "rot0": -9.3,
+     "spin": -0.4,
+     "phase": 5.63
+    },
+    {
+     "file": "sprites/mayra/phone_05.png",
+     "layer": 1,
+     "x": 318,
+     "y": 330,
+     "w": 86,
+     "h": 80,
+     "rot0": 7.7,
+     "spin": -0.25,
+     "phase": 3.61
+    },
+    {
+     "file": "sprites/mayra/phone_06.png",
+     "layer": 1,
+     "x": 10,
+     "y": 470,
+     "w": 91,
+     "h": 90,
+     "rot0": -2.9,
+     "spin": -0.4,
+     "phase": 4.57
+    },
+    {
+     "file": "sprites/mayra/phone_07.png",
+     "layer": 1,
+     "x": 210,
+     "y": 760,
+     "w": 75,
+     "h": 90,
+     "rot0": 10.1,
+     "spin": 0.25,
+     "phase": 0.67
+    },
+    {
+     "file": "sprites/mayra/phone_08.png",
+     "layer": 1,
+     "x": 330,
+     "y": 770,
+     "w": 71,
+     "h": 70,
+     "rot0": 15.3,
+     "spin": -0.25,
+     "phase": 2.02
+    },
+    {
+     "file": "sprites/mayra/phone_09.png",
+     "layer": 0,
+     "x": 300,
+     "y": 240,
+     "w": 41,
+     "h": 40,
+     "rot0": -9.7,
+     "spin": -0.25,
+     "phase": 1.65
+    },
+    {
+     "file": "sprites/mayra/phone_10.png",
+     "layer": 0,
+     "x": 40,
+     "y": 200,
+     "w": 43,
+     "h": 40,
+     "rot0": 8.8,
+     "spin": 0.25,
+     "phase": 0.21
+    },
+    {
+     "file": "sprites/mayra/phone_11.png",
+     "layer": 0,
+     "x": 180,
+     "y": 500,
+     "w": 40,
+     "h": 40,
+     "rot0": 2.1,
+     "spin": -0.4,
+     "phase": 0.17
+    },
+    {
+     "file": "sprites/mayra/phone_12.png",
+     "layer": 0,
+     "x": 120,
+     "y": 800,
+     "w": 33,
+     "h": 40,
+     "rot0": -22.5,
+     "spin": -0.25,
+     "phase": 5.19
+    },
+    {
+     "file": "sprites/mayra/phone_13.png",
+     "layer": 0,
+     "x": 350,
+     "y": 520,
+     "w": 40,
+     "h": 40,
+     "rot0": -3.2,
+     "spin": 0.25,
+     "phase": 5.96
+    }
+   ]
+  }
+ },
+ "carnival": {
+  "laptop": {
+   "base": [
+    1280,
+    720
+   ],
+   "items": [
+    {
+     "file": "sprites/carnival/laptop_00.png",
+     "layer": 2,
+     "x": -40,
+     "y": 380,
+     "w": 218,
+     "h": 118,
+     "rot0": 0.0,
+     "spin": -0.4,
+     "phase": 1.35
+    },
+    {
+     "file": "sprites/carnival/laptop_01.png",
+     "layer": 2,
+     "x": 1130,
+     "y": -30,
+     "w": 229,
+     "h": 100,
+     "rot0": -3.9,
+     "spin": 0.4,
+     "phase": 5.1
+    },
+    {
+     "file": "sprites/carnival/laptop_02.png",
+     "layer": 2,
+     "x": 1150,
+     "y": 500,
+     "w": 218,
+     "h": 84,
+     "rot0": 16.2,
+     "spin": 0.4,
+     "phase": 5.75
+    },
+    {
+     "file": "sprites/carnival/laptop_03.png",
+     "layer": 2,
+     "x": -45,
+     "y": 560,
+     "w": 145,
+     "h": 150,
+     "rot0": -6.1,
+     "spin": -0.25,
+     "phase": 5.6
+    },
+    {
+     "file": "sprites/carnival/laptop_04.png",
+     "layer": 1,
+     "x": 575,
+     "y": 28,
+     "w": 126,
+     "h": 68,
+     "rot0": -17.6,
+     "spin": -0.25,
+     "phase": 2.65
+    },
+    {
+     "file": "sprites/carnival/laptop_05.png",
+     "layer": 1,
+     "x": 585,
+     "y": 590,
+     "w": 138,
+     "h": 60,
+     "rot0": 23.6,
+     "spin": 0.25,
+     "phase": 1.36
+    },
+    {
+     "file": "sprites/carnival/laptop_06.png",
+     "layer": 1,
+     "x": 280,
+     "y": -40,
+     "w": 172,
+     "h": 66,
+     "rot0": -3.9,
+     "spin": 0.25,
+     "phase": 0.87
+    },
+    {
+     "file": "sprites/carnival/laptop_07.png",
+     "layer": 1,
+     "x": 930,
+     "y": 140,
+     "w": 77,
+     "h": 80,
+     "rot0": -6.8,
+     "spin": -0.4,
+     "phase": 4.19
+    },
+    {
+     "file": "sprites/carnival/laptop_08.png",
+     "layer": 1,
+     "x": 20,
+     "y": 250,
+     "w": 70,
+     "h": 70,
+     "rot0": -18.8,
+     "spin": -0.25,
+     "phase": 4.76
+    },
+    {
+     "file": "sprites/carnival/laptop_09.png",
+     "layer": 1,
+     "x": 860,
+     "y": 570,
+     "w": 95,
+     "h": 95,
+     "rot0": -21.2,
+     "spin": 0.4,
+     "phase": 0.23
+    },
+    {
+     "file": "sprites/carnival/laptop_10.png",
+     "layer": 1,
+     "x": 1090,
+     "y": 610,
+     "w": 84,
+     "h": 90,
+     "rot0": -4.5,
+     "spin": -0.25,
+     "phase": 1.23
+    },
+    {
+     "file": "sprites/carnival/laptop_11.png",
+     "layer": 1,
+     "x": 600,
+     "y": 330,
+     "w": 56,
+     "h": 70,
+     "rot0": -24.1,
+     "spin": 0.4,
+     "phase": 6.03
+    },
+    {
+     "file": "sprites/carnival/laptop_12.png",
+     "layer": 0,
+     "x": 560,
+     "y": 320,
+     "w": 48,
+     "h": 60,
+     "rot0": 4.9,
+     "spin": -0.25,
+     "phase": 2.94
+    },
+    {
+     "file": "sprites/carnival/laptop_13.png",
+     "layer": 0,
+     "x": 1200,
+     "y": 640,
+     "w": 62,
+     "h": 60,
+     "rot0": -21.1,
+     "spin": 0.25,
+     "phase": 5.89
+    },
+    {
+     "file": "sprites/carnival/laptop_14.png",
+     "layer": 0,
+     "x": 640,
+     "y": 150,
+     "w": 60,
+     "h": 70,
+     "rot0": -23.4,
+     "spin": -0.25,
+     "phase": 5.1
+    },
+    {
+     "file": "sprites/carnival/laptop_15.png",
+     "layer": 0,
+     "x": 700,
+     "y": 200,
+     "w": 27,
+     "h": 40,
+     "rot0": -20.7,
+     "spin": -0.25,
+     "phase": 4.73
+    },
+    {
+     "file": "sprites/carnival/laptop_16.png",
+     "layer": 0,
+     "x": 50,
+     "y": 300,
+     "w": 28,
+     "h": 40,
+     "rot0": -6.4,
+     "spin": -0.25,
+     "phase": 0.95
+    },
+    {
+     "file": "sprites/carnival/laptop_17.png",
+     "layer": 0,
+     "x": 640,
+     "y": 520,
+     "w": 27,
+     "h": 40,
+     "rot0": 0.9,
+     "spin": -0.4,
+     "phase": 1.78
+    },
+    {
+     "file": "sprites/carnival/laptop_18.png",
+     "layer": 0,
+     "x": 1240,
+     "y": 200,
+     "w": 46,
+     "h": 29,
+     "rot0": -19.7,
+     "spin": 0.4,
+     "phase": 2.35
+    },
+    {
+     "file": "sprites/carnival/laptop_19.png",
+     "layer": 0,
+     "x": 330,
+     "y": 640,
+     "w": 53,
+     "h": 50,
+     "rot0": -6.6,
+     "spin": 0.4,
+     "phase": 3.44
+    }
+   ]
+  },
+  "phone": {
+   "base": [
+    390,
+    844
+   ],
+   "items": [
+    {
+     "file": "sprites/carnival/phone_00.png",
+     "layer": 2,
+     "x": -42,
+     "y": 380,
+     "w": 126,
+     "h": 68,
+     "rot0": 0.7,
+     "spin": 0.25,
+     "phase": 5.21
+    },
+    {
+     "file": "sprites/carnival/phone_01.png",
+     "layer": 2,
+     "x": 310,
+     "y": 330,
+     "w": 138,
+     "h": 60,
+     "rot0": -18.1,
+     "spin": 0.25,
+     "phase": 0.4
+    },
+    {
+     "file": "sprites/carnival/phone_02.png",
+     "layer": 2,
+     "x": 315,
+     "y": 600,
+     "w": 126,
+     "h": 49,
+     "rot0": -24.8,
+     "spin": -0.25,
+     "phase": 3.56
+    },
+    {
+     "file": "sprites/carnival/phone_03.png",
+     "layer": 2,
+     "x": -40,
+     "y": 650,
+     "w": 96,
+     "h": 100,
+     "rot0": -22.9,
+     "spin": -0.4,
+     "phase": 0.73
+    },
+    {
+     "file": "sprites/carnival/phone_04.png",
+     "layer": 1,
+     "x": 8,
+     "y": 28,
+     "w": 92,
+     "h": 49,
+     "rot0": 19.3,
+     "spin": 0.25,
+     "phase": 6.08
+    },
+    {
+     "file": "sprites/carnival/phone_05.png",
+     "layer": 1,
+     "x": 318,
+     "y": 330,
+     "w": 92,
+     "h": 40,
+     "rot0": -11.8,
+     "spin": 0.25,
+     "phase": 3.04
+    },
+    {
+     "file": "sprites/carnival/phone_06.png",
+     "layer": 1,
+     "x": 10,
+     "y": 470,
+     "w": 103,
+     "h": 40,
+     "rot0": -17.8,
+     "spin": -0.4,
+     "phase": 1.65
+    },
+    {
+     "file": "sprites/carnival/phone_07.png",
+     "layer": 1,
+     "x": 210,
+     "y": 760,
+     "w": 87,
+     "h": 90,
+     "rot0": 16.5,
+     "spin": 0.25,
+     "phase": 2.44
+    },
+    {
+     "file": "sprites/carnival/phone_08.png",
+     "layer": 1,
+     "x": 330,
+     "y": 770,
+     "w": 70,
+     "h": 70,
+     "rot0": 6.4,
+     "spin": -0.25,
+     "phase": 4.41
+    },
+    {
+     "file": "sprites/carnival/phone_09.png",
+     "layer": 0,
+     "x": 300,
+     "y": 240,
+     "w": 32,
+     "h": 40,
+     "rot0": 4.6,
+     "spin": 0.4,
+     "phase": 5.75
+    },
+    {
+     "file": "sprites/carnival/phone_10.png",
+     "layer": 0,
+     "x": 40,
+     "y": 200,
+     "w": 41,
+     "h": 40,
+     "rot0": 16.8,
+     "spin": -0.25,
+     "phase": 3.55
+    },
+    {
+     "file": "sprites/carnival/phone_11.png",
+     "layer": 0,
+     "x": 180,
+     "y": 500,
+     "w": 34,
+     "h": 40,
+     "rot0": 20.1,
+     "spin": 0.25,
+     "phase": 3.52
+    },
+    {
+     "file": "sprites/carnival/phone_12.png",
+     "layer": 0,
+     "x": 120,
+     "y": 800,
+     "w": 27,
+     "h": 40,
+     "rot0": -24.5,
+     "spin": -0.4,
+     "phase": 4.36
+    },
+    {
+     "file": "sprites/carnival/phone_13.png",
+     "layer": 0,
+     "x": 350,
+     "y": 520,
+     "w": 28,
+     "h": 40,
+     "rot0": 5.6,
+     "spin": -0.4,
+     "phase": 0.16
+    }
+   ]
+  }
+ },
+ "barat-swagat": {
+  "laptop": {
+   "base": [
+    1280,
+    720
+   ],
+   "items": [
+    {
+     "file": "sprites/barat-swagat/laptop_00.png",
+     "layer": 2,
+     "x": -40,
+     "y": 380,
+     "w": 195,
+     "h": 190,
+     "rot0": 17.3,
+     "spin": 0.25,
+     "phase": 3.06
+    },
+    {
+     "file": "sprites/barat-swagat/laptop_01.png",
+     "layer": 2,
+     "x": 1130,
+     "y": -30,
+     "w": 200,
+     "h": 200,
+     "rot0": 10.5,
+     "spin": -0.4,
+     "phase": 6.01
+    },
+    {
+     "file": "sprites/barat-swagat/laptop_02.png",
+     "layer": 2,
+     "x": 1150,
+     "y": 500,
+     "w": 195,
+     "h": 190,
+     "rot0": -19.2,
+     "spin": -0.4,
+     "phase": 2.11
+    },
+    {
+     "file": "sprites/barat-swagat/laptop_03.png",
+     "layer": 2,
+     "x": -45,
+     "y": 560,
+     "w": 146,
+     "h": 150,
+     "rot0": -19.9,
+     "spin": 0.25,
+     "phase": 5.3
+    },
+    {
+     "file": "sprites/barat-swagat/laptop_04.png",
+     "layer": 1,
+     "x": 575,
+     "y": 28,
+     "w": 112,
+     "h": 110,
+     "rot0": 4.1,
+     "spin": -0.4,
+     "phase": 4.88
+    },
+    {
+     "file": "sprites/barat-swagat/laptop_05.png",
+     "layer": 1,
+     "x": 585,
+     "y": 590,
+     "w": 120,
+     "h": 120,
+     "rot0": 2.2,
+     "spin": -0.25,
+     "phase": 4.0
+    },
+    {
+     "file": "sprites/barat-swagat/laptop_06.png",
+     "layer": 1,
+     "x": 280,
+     "y": -40,
+     "w": 154,
+     "h": 150,
+     "rot0": 11.2,
+     "spin": 0.25,
+     "phase": 0.63
+    },
+    {
+     "file": "sprites/barat-swagat/laptop_07.png",
+     "layer": 1,
+     "x": 930,
+     "y": 140,
+     "w": 77,
+     "h": 80,
+     "rot0": 17.9,
+     "spin": -0.4,
+     "phase": 1.96
+    },
+    {
+     "file": "sprites/barat-swagat/laptop_08.png",
+     "layer": 1,
+     "x": 20,
+     "y": 250,
+     "w": 68,
+     "h": 70,
+     "rot0": -10.4,
+     "spin": 0.25,
+     "phase": 2.58
+    },
+    {
+     "file": "sprites/barat-swagat/laptop_09.png",
+     "layer": 1,
+     "x": 860,
+     "y": 570,
+     "w": 87,
+     "h": 95,
+     "rot0": 18.5,
+     "spin": -0.4,
+     "phase": 0.42
+    },
+    {
+     "file": "sprites/barat-swagat/laptop_10.png",
+     "layer": 1,
+     "x": 1090,
+     "y": 610,
+     "w": 82,
+     "h": 90,
+     "rot0": -21.6,
+     "spin": -0.4,
+     "phase": 5.92
+    },
+    {
+     "file": "sprites/barat-swagat/laptop_11.png",
+     "layer": 1,
+     "x": 600,
+     "y": 330,
+     "w": 63,
+     "h": 70,
+     "rot0": 14.5,
+     "spin": 0.4,
+     "phase": 0.65
+    },
+    {
+     "file": "sprites/barat-swagat/laptop_12.png",
+     "layer": 0,
+     "x": 560,
+     "y": 320,
+     "w": 62,
+     "h": 60,
+     "rot0": -4.2,
+     "spin": -0.25,
+     "phase": 2.65
+    },
+    {
+     "file": "sprites/barat-swagat/laptop_13.png",
+     "layer": 0,
+     "x": 1200,
+     "y": 640,
+     "w": 60,
+     "h": 60,
+     "rot0": 22.0,
+     "spin": 0.25,
+     "phase": 4.09
+    },
+    {
+     "file": "sprites/barat-swagat/laptop_14.png",
+     "layer": 0,
+     "x": 640,
+     "y": 150,
+     "w": 68,
+     "h": 70,
+     "rot0": 9.1,
+     "spin": 0.25,
+     "phase": 5.86
+    },
+    {
+     "file": "sprites/barat-swagat/laptop_15.png",
+     "layer": 0,
+     "x": 700,
+     "y": 200,
+     "w": 40,
+     "h": 40,
+     "rot0": 22.3,
+     "spin": 0.4,
+     "phase": 2.39
+    },
+    {
+     "file": "sprites/barat-swagat/laptop_16.png",
+     "layer": 0,
+     "x": 50,
+     "y": 300,
+     "w": 39,
+     "h": 40,
+     "rot0": -16.5,
+     "spin": -0.25,
+     "phase": 0.72
+    },
+    {
+     "file": "sprites/barat-swagat/laptop_17.png",
+     "layer": 0,
+     "x": 640,
+     "y": 520,
+     "w": 40,
+     "h": 40,
+     "rot0": 1.9,
+     "spin": -0.4,
+     "phase": 4.11
+    },
+    {
+     "file": "sprites/barat-swagat/laptop_18.png",
+     "layer": 0,
+     "x": 1240,
+     "y": 200,
+     "w": 39,
+     "h": 40,
+     "rot0": 8.2,
+     "spin": 0.4,
+     "phase": 2.75
+    },
+    {
+     "file": "sprites/barat-swagat/laptop_19.png",
+     "layer": 0,
+     "x": 330,
+     "y": 640,
+     "w": 48,
+     "h": 50,
+     "rot0": -11.4,
+     "spin": 0.4,
+     "phase": 6.11
+    }
+   ]
+  },
+  "phone": {
+   "base": [
+    390,
+    844
+   ],
+   "items": [
+    {
+     "file": "sprites/barat-swagat/phone_00.png",
+     "layer": 2,
+     "x": -42,
+     "y": 380,
+     "w": 112,
+     "h": 110,
+     "rot0": 2.1,
+     "spin": -0.4,
+     "phase": 1.3
+    },
+    {
+     "file": "sprites/barat-swagat/phone_01.png",
+     "layer": 2,
+     "x": 310,
+     "y": 330,
+     "w": 120,
+     "h": 120,
+     "rot0": -23.8,
+     "spin": 0.4,
+     "phase": 4.01
+    },
+    {
+     "file": "sprites/barat-swagat/phone_02.png",
+     "layer": 2,
+     "x": 315,
+     "y": 600,
+     "w": 113,
+     "h": 110,
+     "rot0": -0.6,
+     "spin": 0.25,
+     "phase": 3.8
+    },
+    {
+     "file": "sprites/barat-swagat/phone_03.png",
+     "layer": 2,
+     "x": -40,
+     "y": 650,
+     "w": 97,
+     "h": 100,
+     "rot0": -22.1,
+     "spin": 0.25,
+     "phase": 0.83
+    },
+    {
+     "file": "sprites/barat-swagat/phone_04.png",
+     "layer": 1,
+     "x": 8,
+     "y": 28,
+     "w": 82,
+     "h": 80,
+     "rot0": -4.0,
+     "spin": 0.4,
+     "phase": 2.33
+    },
+    {
+     "file": "sprites/barat-swagat/phone_05.png",
+     "layer": 1,
+     "x": 318,
+     "y": 330,
+     "w": 80,
+     "h": 80,
+     "rot0": 13.7,
+     "spin": 0.25,
+     "phase": 4.11
+    },
+    {
+     "file": "sprites/barat-swagat/phone_06.png",
+     "layer": 1,
+     "x": 10,
+     "y": 470,
+     "w": 92,
+     "h": 90,
+     "rot0": 12.9,
+     "spin": -0.4,
+     "phase": 0.01
+    },
+    {
+     "file": "sprites/barat-swagat/phone_07.png",
+     "layer": 1,
+     "x": 210,
+     "y": 760,
+     "w": 87,
+     "h": 90,
+     "rot0": 22.2,
+     "spin": 0.25,
+     "phase": 6.05
+    },
+    {
+     "file": "sprites/barat-swagat/phone_08.png",
+     "layer": 1,
+     "x": 330,
+     "y": 770,
+     "w": 68,
+     "h": 70,
+     "rot0": -4.1,
+     "spin": 0.25,
+     "phase": 2.64
+    },
+    {
+     "file": "sprites/barat-swagat/phone_09.png",
+     "layer": 0,
+     "x": 300,
+     "y": 240,
+     "w": 41,
+     "h": 40,
+     "rot0": 16.9,
+     "spin": 0.4,
+     "phase": 2.13
+    },
+    {
+     "file": "sprites/barat-swagat/phone_10.png",
+     "layer": 0,
+     "x": 40,
+     "y": 200,
+     "w": 40,
+     "h": 40,
+     "rot0": 11.6,
+     "spin": 0.25,
+     "phase": 4.47
+    },
+    {
+     "file": "sprites/barat-swagat/phone_11.png",
+     "layer": 0,
+     "x": 180,
+     "y": 500,
+     "w": 39,
+     "h": 40,
+     "rot0": 5.7,
+     "spin": -0.4,
+     "phase": 1.0
+    },
+    {
+     "file": "sprites/barat-swagat/phone_12.png",
+     "layer": 0,
+     "x": 120,
+     "y": 800,
+     "w": 40,
+     "h": 40,
+     "rot0": -0.3,
+     "spin": -0.4,
+     "phase": 3.39
+    },
+    {
+     "file": "sprites/barat-swagat/phone_13.png",
+     "layer": 0,
+     "x": 350,
+     "y": 520,
+     "w": 39,
+     "h": 40,
+     "rot0": -0.9,
+     "spin": 0.4,
+     "phase": 5.26
+    }
+   ]
+  }
+ },
+ "reception": {
+  "laptop": {
+   "base": [
+    1280,
+    720
+   ],
+   "items": [
+    {
+     "file": "sprites/reception/laptop_00.png",
+     "layer": 2,
+     "x": -40,
+     "y": 380,
+     "w": 218,
+     "h": 177,
+     "rot0": -10.0,
+     "spin": 0.4,
+     "phase": 2.46
+    },
+    {
+     "file": "sprites/reception/laptop_01.png",
+     "layer": 2,
+     "x": 1130,
+     "y": -30,
+     "w": 207,
+     "h": 200,
+     "rot0": 13.6,
+     "spin": -0.4,
+     "phase": 5.62
+    },
+    {
+     "file": "sprites/reception/laptop_02.png",
+     "layer": 2,
+     "x": 1150,
+     "y": 500,
+     "w": 81,
+     "h": 190,
+     "rot0": 9.5,
+     "spin": -0.25,
+     "phase": 0.83
+    },
+    {
+     "file": "sprites/reception/laptop_03.png",
+     "layer": 2,
+     "x": -45,
+     "y": 560,
+     "w": 128,
+     "h": 150,
+     "rot0": 20.0,
+     "spin": -0.25,
+     "phase": 2.57
+    },
+    {
+     "file": "sprites/reception/laptop_04.png",
+     "layer": 1,
+     "x": 575,
+     "y": 28,
+     "w": 126,
+     "h": 102,
+     "rot0": -23.7,
+     "spin": 0.4,
+     "phase": 3.3
+    },
+    {
+     "file": "sprites/reception/laptop_05.png",
+     "layer": 1,
+     "x": 585,
+     "y": 590,
+     "w": 124,
+     "h": 120,
+     "rot0": -14.9,
+     "spin": 0.25,
+     "phase": 4.79
+    },
+    {
+     "file": "sprites/reception/laptop_06.png",
+     "layer": 1,
+     "x": 280,
+     "y": -40,
+     "w": 64,
+     "h": 150,
+     "rot0": 18.5,
+     "spin": 0.4,
+     "phase": 4.98
+    },
+    {
+     "file": "sprites/reception/laptop_07.png",
+     "layer": 1,
+     "x": 930,
+     "y": 140,
+     "w": 68,
+     "h": 80,
+     "rot0": -4.2,
+     "spin": 0.4,
+     "phase": 4.6
+    },
+    {
+     "file": "sprites/reception/laptop_08.png",
+     "layer": 1,
+     "x": 20,
+     "y": 250,
+     "w": 31,
+     "h": 70,
+     "rot0": -14.9,
+     "spin": 0.25,
+     "phase": 4.5
+    },
+    {
+     "file": "sprites/reception/laptop_09.png",
+     "layer": 1,
+     "x": 860,
+     "y": 570,
+     "w": 98,
+     "h": 94,
+     "rot0": 18.3,
+     "spin": -0.4,
+     "phase": 1.21
+    },
+    {
+     "file": "sprites/reception/laptop_10.png",
+     "layer": 1,
+     "x": 1090,
+     "y": 610,
+     "w": 32,
+     "h": 90,
+     "rot0": 1.7,
+     "spin": -0.25,
+     "phase": 2.3
+    },
+    {
+     "file": "sprites/reception/laptop_11.png",
+     "layer": 1,
+     "x": 600,
+     "y": 330,
+     "w": 80,
+     "h": 66,
+     "rot0": -20.3,
+     "spin": 0.4,
+     "phase": 2.28
+    },
+    {
+     "file": "sprites/reception/laptop_12.png",
+     "layer": 0,
+     "x": 560,
+     "y": 320,
+     "w": 57,
+     "h": 60,
+     "rot0": -17.8,
+     "spin": 0.25,
+     "phase": 1.14
+    },
+    {
+     "file": "sprites/reception/laptop_13.png",
+     "layer": 0,
+     "x": 1200,
+     "y": 640,
+     "w": 58,
+     "h": 60,
+     "rot0": 2.2,
+     "spin": 0.4,
+     "phase": 5.95
+    },
+    {
+     "file": "sprites/reception/laptop_14.png",
+     "layer": 0,
+     "x": 640,
+     "y": 150,
+     "w": 71,
+     "h": 70,
+     "rot0": 12.1,
+     "spin": 0.4,
+     "phase": 6.01
+    },
+    {
+     "file": "sprites/reception/laptop_15.png",
+     "layer": 0,
+     "x": 700,
+     "y": 200,
+     "w": 39,
+     "h": 40,
+     "rot0": 16.7,
+     "spin": 0.25,
+     "phase": 4.56
+    },
+    {
+     "file": "sprites/reception/laptop_16.png",
+     "layer": 0,
+     "x": 50,
+     "y": 300,
+     "w": 38,
+     "h": 40,
+     "rot0": 19.3,
+     "spin": 0.4,
+     "phase": 0.94
+    },
+    {
+     "file": "sprites/reception/laptop_17.png",
+     "layer": 0,
+     "x": 640,
+     "y": 520,
+     "w": 39,
+     "h": 40,
+     "rot0": -24.7,
+     "spin": -0.4,
+     "phase": 4.54
+    },
+    {
+     "file": "sprites/reception/laptop_18.png",
+     "layer": 0,
+     "x": 1240,
+     "y": 200,
+     "w": 40,
+     "h": 40,
+     "rot0": -6.5,
+     "spin": 0.4,
+     "phase": 1.66
+    },
+    {
+     "file": "sprites/reception/laptop_19.png",
+     "layer": 0,
+     "x": 330,
+     "y": 640,
+     "w": 48,
+     "h": 50,
+     "rot0": 3.6,
+     "spin": 0.25,
+     "phase": 3.82
+    }
+   ]
+  },
+  "phone": {
+   "base": [
+    390,
+    844
+   ],
+   "items": [
+    {
+     "file": "sprites/reception/phone_00.png",
+     "layer": 2,
+     "x": -42,
+     "y": 380,
+     "w": 126,
+     "h": 102,
+     "rot0": -10.4,
+     "spin": -0.4,
+     "phase": 1.0
+    },
+    {
+     "file": "sprites/reception/phone_01.png",
+     "layer": 2,
+     "x": 310,
+     "y": 330,
+     "w": 124,
+     "h": 120,
+     "rot0": 6.3,
+     "spin": 0.4,
+     "phase": 0.55
+    },
+    {
+     "file": "sprites/reception/phone_02.png",
+     "layer": 2,
+     "x": 315,
+     "y": 600,
+     "w": 47,
+     "h": 110,
+     "rot0": -7.9,
+     "spin": -0.25,
+     "phase": 2.24
+    },
+    {
+     "file": "sprites/reception/phone_03.png",
+     "layer": 2,
+     "x": -40,
+     "y": 650,
+     "w": 85,
+     "h": 100,
+     "rot0": -19.8,
+     "spin": 0.25,
+     "phase": 0.62
+    },
+    {
+     "file": "sprites/reception/phone_04.png",
+     "layer": 1,
+     "x": 8,
+     "y": 28,
+     "w": 92,
+     "h": 74,
+     "rot0": 18.1,
+     "spin": 0.25,
+     "phase": 0.22
+    },
+    {
+     "file": "sprites/reception/phone_05.png",
+     "layer": 1,
+     "x": 318,
+     "y": 330,
+     "w": 83,
+     "h": 80,
+     "rot0": 23.3,
+     "spin": -0.4,
+     "phase": 3.74
+    },
+    {
+     "file": "sprites/reception/phone_06.png",
+     "layer": 1,
+     "x": 10,
+     "y": 470,
+     "w": 38,
+     "h": 90,
+     "rot0": 19.5,
+     "spin": 0.25,
+     "phase": 1.66
+    },
+    {
+     "file": "sprites/reception/phone_07.png",
+     "layer": 1,
+     "x": 210,
+     "y": 760,
+     "w": 77,
+     "h": 90,
+     "rot0": 16.1,
+     "spin": 0.25,
+     "phase": 3.22
+    },
+    {
+     "file": "sprites/reception/phone_08.png",
+     "layer": 1,
+     "x": 330,
+     "y": 770,
+     "w": 31,
+     "h": 70,
+     "rot0": -20.3,
+     "spin": 0.4,
+     "phase": 2.59
+    },
+    {
+     "file": "sprites/reception/phone_09.png",
+     "layer": 0,
+     "x": 300,
+     "y": 240,
+     "w": 38,
+     "h": 40,
+     "rot0": -15.2,
+     "spin": 0.4,
+     "phase": 5.87
+    },
+    {
+     "file": "sprites/reception/phone_10.png",
+     "layer": 0,
+     "x": 40,
+     "y": 200,
+     "w": 39,
+     "h": 40,
+     "rot0": -18.8,
+     "spin": -0.4,
+     "phase": 2.76
+    },
+    {
+     "file": "sprites/reception/phone_11.png",
+     "layer": 0,
+     "x": 180,
+     "y": 500,
+     "w": 40,
+     "h": 40,
+     "rot0": 18.9,
+     "spin": 0.25,
+     "phase": 4.94
+    },
+    {
+     "file": "sprites/reception/phone_12.png",
+     "layer": 0,
+     "x": 120,
+     "y": 800,
+     "w": 39,
+     "h": 40,
+     "rot0": -3.9,
+     "spin": -0.4,
+     "phase": 1.1
+    },
+    {
+     "file": "sprites/reception/phone_13.png",
+     "layer": 0,
+     "x": 350,
+     "y": 520,
+     "w": 38,
+     "h": 40,
+     "rot0": -2.7,
+     "spin": 0.25,
+     "phase": 0.26
+    }
+   ]
+  }
+ },
+ "phere": {
+  "laptop": {
+   "base": [
+    1280,
+    720
+   ],
+   "items": [
+    {
+     "file": "sprites/phere/laptop_00.png",
+     "layer": 1,
+     "x": -34,
+     "y": -50,
+     "w": 144,
+     "h": 720,
+     "rot0": 0,
+     "spin": 0,
+     "phase": 0.0,
+     "pillar": true
+    },
+    {
+     "file": "sprites/phere/laptop_01.png",
+     "layer": 1,
+     "x": 1162,
+     "y": -30,
+     "w": 144,
+     "h": 720,
+     "rot0": 0,
+     "spin": 0,
+     "phase": 2.0,
+     "pillar": true
+    }
+   ]
+  },
+  "phone": {
+   "base": [
+    390,
+    844
+   ],
+   "items": [
+    {
+     "file": "sprites/phere/phone_00.png",
+     "layer": 1,
+     "x": -46,
+     "y": 110,
+     "w": 128,
+     "h": 640,
+     "rot0": 0,
+     "spin": 0,
+     "phase": 0.0,
+     "pillar": true
+    },
+    {
+     "file": "sprites/phere/phone_01.png",
+     "layer": 1,
+     "x": 328,
+     "y": 130,
+     "w": 128,
+     "h": 640,
+     "rot0": 0,
+     "spin": 0,
+     "phase": 2.0,
+     "pillar": true
+    }
+   ]
+  }
+ },
+ "sangeet-sandhya": {
+  "laptop": {
+   "base": [
+    1280,
+    720
+   ],
+   "items": [
+    {
+     "file": "sprites/sangeet-sandhya/laptop_00.png",
+     "layer": 2,
+     "x": -40,
+     "y": 380,
+     "w": 218,
+     "h": 157,
+     "rot0": 12.8,
+     "spin": 0.4,
+     "phase": 4.29
+    },
+    {
+     "file": "sprites/sangeet-sandhya/laptop_01.png",
+     "layer": 2,
+     "x": 1130,
+     "y": -30,
+     "w": 82,
+     "h": 200,
+     "rot0": 18.2,
+     "spin": -0.4,
+     "phase": 5.03
+    },
+    {
+     "file": "sprites/sangeet-sandhya/laptop_02.png",
+     "layer": 2,
+     "x": 1150,
+     "y": 500,
+     "w": 218,
+     "h": 176,
+     "rot0": -6.2,
+     "spin": -0.4,
+     "phase": 0.65
+    },
+    {
+     "file": "sprites/sangeet-sandhya/laptop_03.png",
+     "layer": 2,
+     "x": -45,
+     "y": 560,
+     "w": 150,
+     "h": 150,
+     "rot0": 5.3,
+     "spin": -0.25,
+     "phase": 5.11
+    },
+    {
+     "file": "sprites/sangeet-sandhya/laptop_04.png",
+     "layer": 1,
+     "x": 575,
+     "y": 28,
+     "w": 126,
+     "h": 91,
+     "rot0": -23.9,
+     "spin": -0.4,
+     "phase": 3.83
+    },
+    {
+     "file": "sprites/sangeet-sandhya/laptop_05.png",
+     "layer": 1,
+     "x": 585,
+     "y": 590,
+     "w": 49,
+     "h": 120,
+     "rot0": 0.7,
+     "spin": 0.4,
+     "phase": 3.43
+    },
+    {
+     "file": "sprites/sangeet-sandhya/laptop_06.png",
+     "layer": 1,
+     "x": 280,
+     "y": -40,
+     "w": 172,
+     "h": 139,
+     "rot0": 9.5,
+     "spin": 0.4,
+     "phase": 6.17
+    },
+    {
+     "file": "sprites/sangeet-sandhya/laptop_07.png",
+     "layer": 1,
+     "x": 930,
+     "y": 140,
+     "w": 80,
+     "h": 80,
+     "rot0": 15.8,
+     "spin": -0.4,
+     "phase": 3.37
+    },
+    {
+     "file": "sprites/sangeet-sandhya/laptop_08.png",
+     "layer": 1,
+     "x": 20,
+     "y": 250,
+     "w": 54,
+     "h": 70,
+     "rot0": 14.9,
+     "spin": 0.25,
+     "phase": 6.02
+    },
+    {
+     "file": "sprites/sangeet-sandhya/laptop_09.png",
+     "layer": 1,
+     "x": 860,
+     "y": 570,
+     "w": 68,
+     "h": 95,
+     "rot0": -24.0,
+     "spin": -0.25,
+     "phase": 1.78
+    },
+    {
+     "file": "sprites/sangeet-sandhya/laptop_10.png",
+     "layer": 1,
+     "x": 1090,
+     "y": 610,
+     "w": 62,
+     "h": 89,
+     "rot0": -21.1,
+     "spin": -0.4,
+     "phase": 4.86
+    },
+    {
+     "file": "sprites/sangeet-sandhya/laptop_11.png",
+     "layer": 1,
+     "x": 600,
+     "y": 330,
+     "w": 69,
+     "h": 70,
+     "rot0": 5.5,
+     "spin": 0.4,
+     "phase": 1.93
+    },
+    {
+     "file": "sprites/sangeet-sandhya/laptop_12.png",
+     "layer": 0,
+     "x": 560,
+     "y": 320,
+     "w": 57,
+     "h": 60,
+     "rot0": 21.5,
+     "spin": 0.25,
+     "phase": 5.84
+    },
+    {
+     "file": "sprites/sangeet-sandhya/laptop_13.png",
+     "layer": 0,
+     "x": 1200,
+     "y": 640,
+     "w": 57,
+     "h": 60,
+     "rot0": -13.3,
+     "spin": -0.4,
+     "phase": 4.73
+    },
+    {
+     "file": "sprites/sangeet-sandhya/laptop_14.png",
+     "layer": 0,
+     "x": 640,
+     "y": 150,
+     "w": 68,
+     "h": 70,
+     "rot0": 8.5,
+     "spin": 0.25,
+     "phase": 5.63
+    },
+    {
+     "file": "sprites/sangeet-sandhya/laptop_15.png",
+     "layer": 0,
+     "x": 700,
+     "y": 200,
+     "w": 39,
+     "h": 40,
+     "rot0": 9.4,
+     "spin": -0.25,
+     "phase": 3.03
+    },
+    {
+     "file": "sprites/sangeet-sandhya/laptop_16.png",
+     "layer": 0,
+     "x": 50,
+     "y": 300,
+     "w": 39,
+     "h": 40,
+     "rot0": -20.4,
+     "spin": -0.4,
+     "phase": 1.5
+    },
+    {
+     "file": "sprites/sangeet-sandhya/laptop_17.png",
+     "layer": 0,
+     "x": 640,
+     "y": 520,
+     "w": 39,
+     "h": 40,
+     "rot0": 23.7,
+     "spin": 0.4,
+     "phase": 2.47
+    },
+    {
+     "file": "sprites/sangeet-sandhya/laptop_18.png",
+     "layer": 0,
+     "x": 1240,
+     "y": 200,
+     "w": 38,
+     "h": 40,
+     "rot0": -24.9,
+     "spin": 0.4,
+     "phase": 2.37
+    },
+    {
+     "file": "sprites/sangeet-sandhya/laptop_19.png",
+     "layer": 0,
+     "x": 330,
+     "y": 640,
+     "w": 48,
+     "h": 50,
+     "rot0": 12.5,
+     "spin": -0.25,
+     "phase": 5.72
+    }
+   ]
+  },
+  "phone": {
+   "base": [
+    390,
+    844
+   ],
+   "items": [
+    {
+     "file": "sprites/sangeet-sandhya/phone_00.png",
+     "layer": 2,
+     "x": -42,
+     "y": 380,
+     "w": 126,
+     "h": 91,
+     "rot0": 17.5,
+     "spin": 0.4,
+     "phase": 5.82
+    },
+    {
+     "file": "sprites/sangeet-sandhya/phone_01.png",
+     "layer": 2,
+     "x": 310,
+     "y": 330,
+     "w": 49,
+     "h": 120,
+     "rot0": -13.5,
+     "spin": 0.4,
+     "phase": 5.27
+    },
+    {
+     "file": "sprites/sangeet-sandhya/phone_02.png",
+     "layer": 2,
+     "x": 315,
+     "y": 600,
+     "w": 126,
+     "h": 102,
+     "rot0": -24.9,
+     "spin": -0.25,
+     "phase": 0.7
+    },
+    {
+     "file": "sprites/sangeet-sandhya/phone_03.png",
+     "layer": 2,
+     "x": -40,
+     "y": 650,
+     "w": 100,
+     "h": 100,
+     "rot0": -8.2,
+     "spin": 0.25,
+     "phase": 3.87
+    },
+    {
+     "file": "sprites/sangeet-sandhya/phone_04.png",
+     "layer": 1,
+     "x": 8,
+     "y": 28,
+     "w": 92,
+     "h": 66,
+     "rot0": -19.8,
+     "spin": 0.4,
+     "phase": 4.62
+    },
+    {
+     "file": "sprites/sangeet-sandhya/phone_05.png",
+     "layer": 1,
+     "x": 318,
+     "y": 330,
+     "w": 33,
+     "h": 80,
+     "rot0": 15.8,
+     "spin": -0.25,
+     "phase": 4.48
+    },
+    {
+     "file": "sprites/sangeet-sandhya/phone_06.png",
+     "layer": 1,
+     "x": 10,
+     "y": 470,
+     "w": 103,
+     "h": 83,
+     "rot0": 21.2,
+     "spin": -0.4,
+     "phase": 2.29
+    },
+    {
+     "file": "sprites/sangeet-sandhya/phone_07.png",
+     "layer": 1,
+     "x": 210,
+     "y": 760,
+     "w": 90,
+     "h": 90,
+     "rot0": 15.7,
+     "spin": -0.25,
+     "phase": 1.3
+    },
+    {
+     "file": "sprites/sangeet-sandhya/phone_08.png",
+     "layer": 1,
+     "x": 330,
+     "y": 770,
+     "w": 54,
+     "h": 70,
+     "rot0": -6.3,
+     "spin": 0.4,
+     "phase": 5.59
+    },
+    {
+     "file": "sprites/sangeet-sandhya/phone_09.png",
+     "layer": 0,
+     "x": 300,
+     "y": 240,
+     "w": 38,
+     "h": 40,
+     "rot0": 24.4,
+     "spin": -0.4,
+     "phase": 1.54
+    },
+    {
+     "file": "sprites/sangeet-sandhya/phone_10.png",
+     "layer": 0,
+     "x": 40,
+     "y": 200,
+     "w": 38,
+     "h": 40,
+     "rot0": 22.1,
+     "spin": 0.4,
+     "phase": 2.36
+    },
+    {
+     "file": "sprites/sangeet-sandhya/phone_11.png",
+     "layer": 0,
+     "x": 180,
+     "y": 500,
+     "w": 39,
+     "h": 40,
+     "rot0": -19.1,
+     "spin": 0.25,
+     "phase": 0.83
+    },
+    {
+     "file": "sprites/sangeet-sandhya/phone_12.png",
+     "layer": 0,
+     "x": 120,
+     "y": 800,
+     "w": 39,
+     "h": 40,
+     "rot0": -24.8,
+     "spin": 0.4,
+     "phase": 6.05
+    },
+    {
+     "file": "sprites/sangeet-sandhya/phone_13.png",
+     "layer": 0,
+     "x": 350,
+     "y": 520,
+     "w": 39,
+     "h": 40,
+     "rot0": 22.3,
+     "spin": -0.4,
+     "phase": 3.08
+    }
+   ]
+  }
+ }
+}
